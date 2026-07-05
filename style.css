@@ -198,6 +198,15 @@ p {
     transition: 1s;
 }
 
+.project-indicator {
+    width: 100%;
+    border: none;
+    background: #161616;
+    height: 3px;
+    margin-top: 50px;
+    transition: 1s;
+}
+
 /* footer */
 .footer {
     margin-top: 50px;
@@ -225,6 +234,10 @@ p {
 
 .projects img {
     width: 100%;
+}
+
+.projects .row {
+    margin-bottom: 25px;
 }
 
 /* About Me */
